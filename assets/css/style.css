@@ -1,0 +1,358 @@
+.page {
+  display: none;
+  min-height: 100vh;
+  width: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+  background-color: rgb(134, 162, 180);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6, button, input, select {
+  font-family: "Poppins", sans-serif;
+}
+
+#home-page {
+    background-color: #3f5568; 
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.dashboard-title-bar {
+    background-color: #000;  
+    color: #fff;              
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#loginSection {
+  min-height: 100vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0e055a, #24395e);
+}
+
+#loginSection .login-card {
+  max-width: 400px;
+  width: 100%;
+  background-color: #45474b;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+#loginSection .login-card h2 {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+#loginSection .login-card h6 {
+  margin-bottom: 2rem;
+  color: #ffffff;
+}
+
+#loginSection .login-card input.form-control {
+  border-radius: 50px;
+  background-color: #777373;
+  padding: 0.75rem 1rem;
+}
+
+#loginSection .login-card button {
+  border-radius: 50px;
+  font-weight: bold;
+  padding: 0.6rem 1rem;
+  background-color: #0e055a;
+}
+
+#loginSection #loginError {
+  margin-top: 0.5rem;
+  display: none;
+  font-weight: 500;
+}
+
+#home-page {
+   background-color:rgb(134, 162, 180);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.dashboard-title-bar {
+  width: 100%;
+  background-color: #000000;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 40px;
+}
+
+.dashboard-title-bar h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  width: 90%;
+  max-width: 1000px;
+  margin-bottom: 40px;
+}
+
+.card {
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.card p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.card-customers { background-color: #071e36; }
+.card-items { background-color: #0a5a1d; }
+.card-orders { background-color: #d87c03; }
+
+.dashboard-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.dashboard-buttons button {
+  padding: 12px 28px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 500;
+  transition: all 0.3s ease;
+   border-radius: 30px;
+  border: 6px solid #000;
+}
+
+.dashboard-buttons button:nth-child(1) {
+  background-color: #6d6d6e;
+  color: #000;
+}
+
+.dashboard-buttons button:nth-child(2) {
+ background-color: #6d6d6e;
+  color: #000;
+}
+
+.dashboard-buttons button:nth-child(3) {
+  background-color: #6d6d6e;
+  color: #000;
+}
+
+.dashboard-buttons button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+  background-color: #202020;
+  color: #d1d0d0;
+}
+
+.navbar {
+  background-color: #000 !important; 
+  padding: 15px;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+
+.nav-link:hover,
+.nav-link.active {
+  color: #00aaff !important; 
+}
+
+.navbar-toggler {
+  border-color: #fff;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+
+#customer-page .customer-title {
+    background: #000;
+    width: 100%;
+    border-radius: 18px;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+#btn-customer-modal-open {
+  background-color: #07660e !important;
+  border: 3px solid #000000 !important;
+  color: #fff !important;
+  font-weight: 600;
+  padding: 10px 25px;
+}
+
+.customer-table-head th {
+    background: #001b74 !important;
+    color: #fff;
+    font-weight: 600;
+}
+
+#customer-table-body td {
+    background: #b6abaa;
+    color: #000;
+}
+
+.action-edit {
+    background: #ffc107 !important;
+    color: #000 !important;
+    font-weight: 600;
+}
+
+.action-delete {
+    background: #ad0717 !important;
+    font-weight: 600;
+}
+
+#customer-page table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-container {
+    width: 100%;
+    padding-right: 20px;
+}
+
+#btn-customer-modal-open {
+    border: none;
+    font-size: 1rem;
+}
+
+#item-page {
+  padding: 20px;
+}
+
+#item-page .item-header {
+  background: #000;
+  padding: 15px;
+  font-size: 20px;
+  border-radius: 18px;
+  text-align: center;
+  color: #fff;
+  font-weight: bold;
+}
+
+#btn-item-modal-open {
+  background-color: #07660e !important;
+  border: 3px solid #000000 !important;
+  color: #fff !important;
+  font-weight: 600;
+  padding: 10px 25px;
+}
+
+#item-page table thead th {
+  background: #001b74 !important;
+  color: #fff !important;
+  font-weight: 600;
+}
+
+#item-page table tbody td {
+  background: #b6abaa;
+  color: #000;
+}
+
+#item-page table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#order-page .order-header {
+  background-color: #000;
+  padding: 15px;
+  font-size: 20px;
+  border-radius: 15px;
+}
+
+#order-page .order-title {
+    background: #000;
+    width: 100%;
+    border-radius: 18px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    padding: 12px;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#btn-add-item {
+   background-color: #07660e !important;
+  border: 3px solid #000000 !important;
+  color: #fff !important;
+  font-weight: 600;
+  padding: 10px 25px;
+ 
+}
+#order-total {
+  color: #07660e !important; 
+  font-weight: 700;
+}
+
+#order-page table thead th {
+    background: #001b74 !important;
+    color: #fff;
+    font-weight: 600;
+}
+
+#order-page table tbody td {
+    background: #777373;
+    color: #000;
+}
+
+#order-page table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
